@@ -1,0 +1,37 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "B2B ATS Hiring & Tech-Stack Signals",
+      "transformation": {
+        "fields": [
+          "platform",
+          "companySlug",
+          "title",
+          "department",
+          "location",
+          "workplaceType",
+          "techStackSignals",
+          "compensation",
+          "publishedAt",
+          "applyUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "platform": { "label": "ATS", "format": "text" },
+          "companySlug": { "label": "Company", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "department": { "label": "Department", "format": "text" },
+          "location": { "label": "Location", "format": "text" },
+          "workplaceType": { "label": "Workplace", "format": "text" },
+          "techStackSignals": { "label": "Tech Stack", "format": "array" },
+          "compensation": { "label": "Compensation", "format": "object" },
+          "publishedAt": { "label": "Published At", "format": "text" },
+          "applyUrl": { "label": "Apply URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

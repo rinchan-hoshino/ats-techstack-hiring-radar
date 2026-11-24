@@ -1,0 +1,429 @@
+{
+  "summary": {
+    "startedAt": "2026-11-24T11:46:28.739Z",
+    "finishedAt": "2026-11-24T11:46:31.191Z",
+    "durationMs": 2452,
+    "totalTargets": 3,
+    "succeededTargets": 3,
+    "failedTargets": 0,
+    "totalJobsPushed": 15,
+    "targets": [
+      {
+        "input": "https://boards.greenhouse.io/cloudflare",
+        "platform": "greenhouse",
+        "companySlug": "cloudflare",
+        "status": "ok",
+        "fetchedCount": 502,
+        "filteredCount": 502,
+        "pushedCount": 5,
+        "error": null
+      },
+      {
+        "input": "linear",
+        "platform": "ashby",
+        "companySlug": "linear",
+        "status": "ok",
+        "fetchedCount": 30,
+        "filteredCount": 30,
+        "pushedCount": 5,
+        "error": null
+      },
+      {
+        "input": "lever:spotify",
+        "platform": "lever",
+        "companySlug": "spotify",
+        "status": "ok",
+        "fetchedCount": 88,
+        "filteredCount": 88,
+        "pushedCount": 5,
+        "error": null
+      }
+    ]
+  },
+  "jobs": [
+    {
+      "id": "greenhouse:cloudflare:7695702",
+      "platform": "greenhouse",
+      "companySlug": "cloudflare",
+      "title": "Account Executive, FedCiv",
+      "department": "Field Sales",
+      "team": null,
+      "location": "Hybrid",
+      "workplaceType": "hybrid",
+      "employmentType": null,
+      "compensation": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "interval": null,
+        "rawText": null
+      },
+      "techStackSignals": [
+        "Cloudflare"
+      ],
+      "publishedAt": "2026-03-09T20:05:19.000Z",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/7695702?gh_jid=7695702",
+      "descriptionText": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company. At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, l..."
+    },
+    {
+      "id": "greenhouse:cloudflare:8392878",
+      "platform": "greenhouse",
+      "companySlug": "cloudflare",
+      "title": "Account Executive, Start Ups",
+      "department": "Field Sales",
+      "team": null,
+      "location": "Hybrid",
+      "workplaceType": "hybrid",
+      "employmentType": null,
+      "compensation": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "interval": null,
+        "rawText": null
+      },
+      "techStackSignals": [
+        "Cloudflare"
+      ],
+      "publishedAt": "2026-11-19T12:12:47.000Z",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8392878?gh_jid=8392878",
+      "descriptionText": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company. At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, l..."
+    },
+    {
+      "id": "greenhouse:cloudflare:8097321",
+      "platform": "greenhouse",
+      "companySlug": "cloudflare",
+      "title": "AI Security Research & Red Team Engineer",
+      "department": "Security",
+      "team": null,
+      "location": "Hybrid",
+      "workplaceType": "hybrid",
+      "employmentType": null,
+      "compensation": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "interval": null,
+        "rawText": null
+      },
+      "techStackSignals": [
+        "Cloudflare"
+      ],
+      "publishedAt": "2026-08-10T15:02:09.000Z",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
+      "descriptionText": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company. At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, l..."
+    },
+    {
+      "id": "greenhouse:cloudflare:8287256",
+      "platform": "greenhouse",
+      "companySlug": "cloudflare",
+      "title": "Associate, Strategic Finance & Investor Relations",
+      "department": "Accounting and Finance",
+      "team": null,
+      "location": "Hybrid",
+      "workplaceType": "hybrid",
+      "employmentType": null,
+      "compensation": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "interval": null,
+        "rawText": null
+      },
+      "techStackSignals": [
+        "Cloudflare"
+      ],
+      "publishedAt": "2026-10-19T13:15:43.000Z",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8287256?gh_jid=8287256",
+      "descriptionText": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company. At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, l..."
+    },
+    {
+      "id": "greenhouse:cloudflare:8288902",
+      "platform": "greenhouse",
+      "companySlug": "cloudflare",
+      "title": "Business Development Representative",
+      "department": "BDR",
+      "team": null,
+      "location": "Hybrid",
+      "workplaceType": "hybrid",
+      "employmentType": null,
+      "compensation": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "interval": null,
+        "rawText": null
+      },
+      "techStackSignals": [
+        "Cloudflare"
+      ],
+      "publishedAt": "2026-10-16T13:33:42.000Z",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
+      "descriptionText": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company. At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, l..."
+    },
+    {
+      "id": "ashby:linear:d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+      "platform": "ashby",
+      "companySlug": "linear",
+      "title": "Senior / Staff Fullstack Engineer",
+      "department": "Product",
+      "team": "Engineering",
+      "location": "Europe",
+      "workplaceType": "remote",
+      "employmentType": "FullTime",
+      "compensation": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "interval": null,
+        "rawText": null
+      },
+      "techStackSignals": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "GraphQL",
+        "GCP",
+        "Kubernetes",
+        "Postgres",
+        "Redis"
+      ],
+      "publishedAt": "2021-04-27T20:13:45.158Z",
+      "applyUrl": "https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff/application",
+      "descriptionText": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requires. Founded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North America, Europe, and Australia, and we’re continuing to grow internationally. What unites us is relentless focus, fast execution, and a deep care for software craftsmanship. As a small team, we’re all generalists and constantly picking up new challenges. When it comes to code, we’re looking to work with experienced people who can pick a problem and solve it. We use TypeScript and build scalable systems so we can continuously make progress on a solid foundation. We don’t expect you to have a background in everything we use, but we do expect strong JavaScript fundamentals and a background working with React and TypeScript. Location & work mode Linear is a remote-first company, with optional co-working offices in San Francisco, New York, and London. This role is open to candidates based in No..."
+    },
+    {
+      "id": "ashby:linear:cd5ae036-0223-427a-b038-ba16ef9dcb32",
+      "platform": "ashby",
+      "companySlug": "linear",
+      "title": "Senior / Staff Fullstack Engineer",
+      "department": "Product",
+      "team": "Engineering",
+      "location": "North America",
+      "workplaceType": "remote",
+      "employmentType": "FullTime",
+      "compensation": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "interval": null,
+        "rawText": null
+      },
+      "techStackSignals": [
+        "TypeScript",
+        "React",
+        "GraphQL",
+        "GCP",
+        "Kubernetes",
+        "Postgres",
+        "Redis"
+      ],
+      "publishedAt": "2021-08-18T20:48:26.891Z",
+      "applyUrl": "https://jobs.ashbyhq.com/linear/cd5ae036-0223-427a-b038-ba16ef9dcb32/application",
+      "descriptionText": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requires. Founded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North America, Europe, and Australia, and we’re continuing to grow internationally. What unites us is relentless focus, fast execution, and a deep care for software craftsmanship. As a small team, we’re all generalists that work across the full stack (built in Typescript end-to-end). We’re looking for experienced engineers that thrive in an environment of autonomy and individual responsibility to help us build the future of product development. Location & work mode Linear is a remote-first company, with optional co-working offices in San Francisco, New York, and London. This role is open to candidates based in the US and Europe. You can work from anywhere within those regions. We value deep focus and async collaboration, with intentional moments to connect in person through team off-sites, optio..."
+    },
+    {
+      "id": "ashby:linear:069c4628-88d7-4e4d-b393-c996fc7f3076",
+      "platform": "ashby",
+      "companySlug": "linear",
+      "title": "Senior / Staff Product Engineer",
+      "department": "Product",
+      "team": "Engineering",
+      "location": "Europe",
+      "workplaceType": "remote",
+      "employmentType": "FullTime",
+      "compensation": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "interval": null,
+        "rawText": null
+      },
+      "techStackSignals": [
+        "TypeScript",
+        "React",
+        "GraphQL",
+        "GCP",
+        "Kubernetes",
+        "Postgres",
+        "Redis"
+      ],
+      "publishedAt": "2022-01-22T08:49:37.626Z",
+      "applyUrl": "https://jobs.ashbyhq.com/linear/069c4628-88d7-4e4d-b393-c996fc7f3076/application",
+      "descriptionText": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requires. Founded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North America, Europe, and Australia, and we’re continuing to grow internationally. What unites us is relentless focus, fast execution, and a deep care for software craftsmanship. As a small team, we’re all generalists that work across the full stack (built in Typescript end-to-end). We’re looking for experienced engineers that thrive in an environment of autonomy and individual responsibility to help us build the future of product development. Location & work mode Linear is a remote-first company, with optional co-working offices in San Francisco, New York, and London. This role is open to candidates based in the US and Europe. You can work from anywhere within these regions. We value deep focus and async collaboration, with intentional moments to connect in person through team off-sites, optio..."
+    },
+    {
+      "id": "ashby:linear:12f8f208-0b9c-4569-bb3d-41c8a197029e",
+      "platform": "ashby",
+      "companySlug": "linear",
+      "title": "Senior / Staff Product Engineer",
+      "department": "Product",
+      "team": "Engineering",
+      "location": "North America",
+      "workplaceType": "remote",
+      "employmentType": "FullTime",
+      "compensation": {
+        "min": 240000,
+        "max": 320000,
+        "currency": "USD",
+        "interval": "year",
+        "rawText": "$240K - $320K"
+      },
+      "techStackSignals": [
+        "TypeScript",
+        "React",
+        "GraphQL",
+        "GCP",
+        "Kubernetes",
+        "Postgres",
+        "Redis"
+      ],
+      "publishedAt": "2026-03-04T02:08:44.483Z",
+      "applyUrl": "https://jobs.ashbyhq.com/linear/12f8f208-0b9c-4569-bb3d-41c8a197029e/application",
+      "descriptionText": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requires. Founded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North America, Europe, and Australia, and we’re continuing to grow internationally. What unites us is relentless focus, fast execution, and a deep care for software craftsmanship. As a small team, we’re all generalists that work across the full stack (built in Typescript end-to-end). We’re looking for experienced engineers that thrive in an environment of autonomy and individual responsibility to help us build the future of product development. Location & work mode Linear is a remote-first company, with optional co-working offices in San Francisco, New York, and London. This role is open to candidates based in the US and Europe. You can work from anywhere within these regions. We value deep focus and async collaboration, with intentional moments to connect in person through team off-sites, optio..."
+    },
+    {
+      "id": "ashby:linear:0c7c2e26-0a98-42cf-a47c-9a3999fb513b",
+      "platform": "ashby",
+      "companySlug": "linear",
+      "title": "Product Engineer",
+      "department": "Product",
+      "team": "Engineering",
+      "location": "North America",
+      "workplaceType": "remote",
+      "employmentType": "FullTime",
+      "compensation": {
+        "min": 174000,
+        "max": 245000,
+        "currency": "USD",
+        "interval": "year",
+        "rawText": "$174K - $245K"
+      },
+      "techStackSignals": [
+        "TypeScript",
+        "React",
+        "GraphQL",
+        "GCP",
+        "Kubernetes",
+        "Postgres",
+        "Redis"
+      ],
+      "publishedAt": "2026-06-09T18:45:53.014Z",
+      "applyUrl": "https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b/application",
+      "descriptionText": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requires. Founded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North America, Europe, and Australia, and we’re continuing to grow internationally. What unites us is relentless focus, fast execution, and a deep care for software craftsmanship. As a small team, we're all generalists that work across the full stack (built in TypeScript end-to-end). We’re looking for engineers that thrive in an environment of autonomy and individual responsibility to help us build the future of product development. Location & work mode Linear is a remote-first company, with optional co-working offices in San Francisco, New York, and London. This role is open to candidates based in North America. You can work from anywhere within this region. We value deep focus and async collaboration, with intentional moments to connect in person through team off-sites, optional co-working, an..."
+    },
+    {
+      "id": "lever:spotify:2a55d6c9-c564-443a-be3e-a3851db5a93b",
+      "platform": "lever",
+      "companySlug": "spotify",
+      "title": "Account Executive - Commercial, Spotify Technology",
+      "department": "Operations and Business Support",
+      "team": "Platform",
+      "location": "New York, NY",
+      "workplaceType": "hybrid",
+      "employmentType": "Permanent",
+      "compensation": {
+        "min": 87069,
+        "max": 124385,
+        "currency": "USD",
+        "interval": "year",
+        "rawText": "$87,069-$124,385"
+      },
+      "techStackSignals": [],
+      "publishedAt": "2026-10-23T15:00:40.768Z",
+      "applyUrl": "https://jobs.lever.co/spotify/2a55d6c9-c564-443a-be3e-a3851db5a93b/apply",
+      "descriptionText": "Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software. Our products, including Backstage Portal, Confidence, and Xirp, support developers and AI-powered systems as they navigate increasingly complex engineering environments. As an Account Executive on our Commercial team, you will drive new business for Spotify Technology. You'll focus on companies with fewer than 1,000 employees, where sales cycles typically run from weeks to a few months and success depends on a repeatable, scalable sales motion. You'll manage a high volume of opportunities, work with one or a small group of decision-makers (often a hands-on engineering leader or CTO), and move deals efficiently from the first conversation to close. You'll also help shape the playbook that enables our commercial business to grow. You'll collaborate with Sales Engineering, Marketing, Product, and Customer Success to create a seamless customer experience. Your ability to quickly understand customers' technical needs and connect them to clear business value will be key to your success. What You'll Do • Identify and pursue new business opportunities with com..."
+    },
+    {
+      "id": "lever:spotify:2d67c471-9015-41c0-a041-b982ec4a14fd",
+      "platform": "lever",
+      "companySlug": "spotify",
+      "title": "Account Executive - Commercial, Spotify Technology",
+      "department": "Operations and Business Support",
+      "team": "Platform",
+      "location": "London",
+      "workplaceType": "hybrid",
+      "employmentType": "Permanent",
+      "compensation": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "interval": null,
+        "rawText": null
+      },
+      "techStackSignals": [],
+      "publishedAt": "2026-10-23T21:51:17.203Z",
+      "applyUrl": "https://jobs.lever.co/spotify/2d67c471-9015-41c0-a041-b982ec4a14fd/apply",
+      "descriptionText": "Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software. Our products, including Backstage Portal, Confidence, and Xirp, support developers and AI-powered systems as they navigate increasingly complex engineering environments. As an Account Executive on our Commercial team, you will drive new business for Spotify Technology. You'll focus on companies with fewer than 1,000 employees, where sales cycles typically run from weeks to a few months and success depends on a repeatable, scalable sales motion. You'll manage a high volume of opportunities, work with one or a small group of decision-makers (often a hands-on engineering leader or CTO), and move deals efficiently from the first conversation to close. You'll also help shape the playbook that enables our commercial business to grow. You'll collaborate with Sales Engineering, Marketing, Product, and Customer Success to create a seamless customer experience. Your ability to quickly understand customers' technical needs and connect them to clear business value will be key to your success. What You'll Do • Identify and pursue new business opportunities with com..."
+    },
+    {
+      "id": "lever:spotify:f263a2af-0a4e-4540-a0f6-adb3655e027b",
+      "platform": "lever",
+      "companySlug": "spotify",
+      "title": "Account Executive - Commercial, Spotify Technology",
+      "department": "Operations and Business Support",
+      "team": "Platform",
+      "location": "Toronto",
+      "workplaceType": "hybrid",
+      "employmentType": "Permanent",
+      "compensation": {
+        "min": 82902,
+        "max": 118432,
+        "currency": "USD",
+        "interval": "year",
+        "rawText": "$82,902 – $118,432"
+      },
+      "techStackSignals": [],
+      "publishedAt": "2026-10-23T15:03:09.073Z",
+      "applyUrl": "https://jobs.lever.co/spotify/f263a2af-0a4e-4540-a0f6-adb3655e027b/apply",
+      "descriptionText": "Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software. Our products, including Backstage Portal, Confidence, and Xirp, support developers and AI-powered systems as they navigate increasingly complex engineering environments. As an Account Executive on our Commercial team, you will drive new business for Spotify Technology. You'll focus on companies with fewer than 1,000 employees, where sales cycles typically run from weeks to a few months and success depends on a repeatable, scalable sales motion. You'll manage a high volume of opportunities, work with one or a small group of decision-makers (often a hands-on engineering leader or CTO), and move deals efficiently from the first conversation to close. You'll also help shape the playbook that enables our commercial business to grow. You'll collaborate with Sales Engineering, Marketing, Product, and Customer Success to create a seamless customer experience. Your ability to quickly understand customers' technical needs and connect them to clear business value will be key to your success. What You'll Do • Identify and pursue new business opportunities with com..."
+    },
+    {
+      "id": "lever:spotify:cf13d272-92ac-407d-89bf-7f20d20f7961",
+      "platform": "lever",
+      "companySlug": "spotify",
+      "title": "Account Executive - Enterprise, Spotify Technology",
+      "department": "Operations and Business Support",
+      "team": "Platform",
+      "location": "New York, NY",
+      "workplaceType": "remote",
+      "employmentType": "Permanent",
+      "compensation": {
+        "min": 110392,
+        "max": 157704,
+        "currency": "USD",
+        "interval": "year",
+        "rawText": "$110,392-157,704"
+      },
+      "techStackSignals": [],
+      "publishedAt": "2026-10-23T14:56:33.133Z",
+      "applyUrl": "https://jobs.lever.co/spotify/cf13d272-92ac-407d-89bf-7f20d20f7961/apply",
+      "descriptionText": "Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software. Our products, including Backstage Portal, Confidence, and Xirp, support developers and AI-powered systems as they navigate increasingly complex engineering environments. As an Account Executive on our Enterprise team, you will drive new business for Spotify Technology. You'll focus on organizations with 1,000+ employees, where engineering environments are complex, buying committees span engineering, finance, procurement, security, and legal, and large deals can take many months to close. Success in this role comes from long-term strategy: building account plans, developing deep relationships, and positioning our products as a strategic investment in how large engineering organizations work. You'll collaborate with Sales Engineering, Marketing, Product, and Customer Success to close new business, expand existing customer relationships, and cross-sell products across our portfolio. Your ability to understand both the technical depth of our products and the strategic priorities of senior engineering and business leaders will be key to your success. What Y..."
+    },
+    {
+      "id": "lever:spotify:b24fe5e5-dcb2-4238-a883-5fdb6bd404db",
+      "platform": "lever",
+      "companySlug": "spotify",
+      "title": "Accounting Analyst, Content Accounting",
+      "department": "Finance",
+      "team": "Accounting",
+      "location": "New York, NY",
+      "workplaceType": "hybrid",
+      "employmentType": null,
+      "compensation": {
+        "min": 75645,
+        "max": 94556,
+        "currency": "USD",
+        "interval": "per-year-salary",
+        "rawText": null
+      },
+      "techStackSignals": [
+        "SQL",
+        "BigQuery"
+      ],
+      "publishedAt": "2026-11-13T10:27:28.197Z",
+      "applyUrl": "https://jobs.lever.co/spotify/b24fe5e5-dcb2-4238-a883-5fdb6bd404db/apply",
+      "descriptionText": "Our Global Content Accounting Operations team makes sure the songwriters behind the music on Spotify are accurately accounted for and paid, everywhere in the world. Reporting to the Manager of Content Accounting, you’ll support songwriter royalty accounting globally and partner closely with Legal, Licensing, Technical Accounting, and Engineering. You’ll also help shape what comes next: rolling out claiming processes in new territories as Spotify expands, finding new ways to show the accounting impact of business decisions, steering updates to our claiming systems, and streamlining month-end close in a fast-growing region. What You'll do Execute the monthly global content accounting close, delivering accurate results on time for reporting, including account reconciliations, roll-forward analyses, and insight-driven flux commentary. Review licensor claim files and invoices promptly and accurately, meeting all contractual deadlines and flagging discrepancies for resolution. Review and interpret legal agreements to ensure royalty payments are calculated and disbursed correctly, and give clear, timely feedback to internal and external stakeholders on royalty calculations and invoice..."
+    }
+  ]
+}

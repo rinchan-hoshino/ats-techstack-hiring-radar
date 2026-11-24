@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "apify-ats-jobs",
+  "title": "B2B Multi-ATS Hiring & Tech-Stack Signal Aggregator",
+  "description": "Zero-login Apify Actor aggregating structured job postings, normalized compensation, and 60+ B2B tech-stack signals from Greenhouse, Lever, Ashby, and Workable.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "ts-crawlee-cheerio"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
