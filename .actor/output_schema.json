@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output schema of B2B Multi-ATS Hiring & Tech-Stack Signal Aggregator",
+  "properties": {
+    "jobs": {
+      "type": "string",
+      "title": "Job Postings & Tech-Stack Signals",
+      "description": "Structured job postings with normalized compensation bands and B2B tech-stack signals.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "runSummary": {
+      "type": "string",
+      "title": "Run Summary",
+      "description": "Per-target fetch, filter, and push diagnostics saved to the default key-value store.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_SUMMARY"
+    }
+  }
+}
