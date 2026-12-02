@@ -1,9 +1,9 @@
 {
   "actorSpecification": 1,
-  "name": "apify-ats-jobs",
-  "title": "B2B Multi-ATS Hiring & Tech-Stack Signal Aggregator",
-  "description": "Zero-login Apify Actor aggregating structured job postings, normalized compensation, and 60+ B2B tech-stack signals from Greenhouse, Lever, Ashby, and Workable.",
-  "version": "1.0",
+  "name": "ats-techstack-hiring-radar",
+  "title": "Greenhouse, Lever, Ashby & Workable Hiring Radar",
+  "description": "Extract structured job postings, normalized salary bands, and 60+ B2B tech-stack hiring signals directly from public Greenhouse, Lever, Ashby, and Workable boards with zero login.",
+  "version": "1.1",
   "meta": {
     "templateId": "ts-crawlee-cheerio"
   },

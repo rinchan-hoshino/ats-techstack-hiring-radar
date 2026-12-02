@@ -1,17 +1,20 @@
 {
-  "title": "B2B Multi-ATS Hiring & Tech-Stack Signal Aggregator Input",
+  "title": "Greenhouse, Lever, Ashby & Workable Hiring Radar Input",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
     "targets": {
       "title": "Company Targets",
       "type": "array",
-      "description": "List of company slugs, shorthand ('greenhouse:stripe', 'ashby:linear', 'lever:plaid', 'workable:workable'), ATS board URLs, or { platform, slug } objects. Bare slugs auto-probe all 4 ATS APIs.",
+      "description": "List of company slugs, shorthand ('greenhouse:cloudflare', 'ashby:linear', 'lever:plaid', 'workable:workable'), ATS board URLs, or { platform, slug } objects. Bare slugs auto-probe all 4 ATS APIs.",
       "editor": "json",
+      "default": [
+        "greenhouse:cloudflare",
+        "ashby:linear"
+      ],
       "prefill": [
         "greenhouse:cloudflare",
-        "ashby:linear",
-        "lever:plaid"
+        "ashby:linear"
       ],
       "minItems": 1
     },
@@ -38,6 +41,7 @@
       "type": "integer",
       "description": "Maximum number of validated job postings to output per target company.",
       "default": 50,
+      "prefill": 10,
       "minimum": 1,
       "maximum": 1000
     },
@@ -46,6 +50,7 @@
       "type": "integer",
       "description": "Maximum total number of validated job postings across all targets.",
       "default": 200,
+      "prefill": 20,
       "minimum": 1,
       "maximum": 5000
     },
