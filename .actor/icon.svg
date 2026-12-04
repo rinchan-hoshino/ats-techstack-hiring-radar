@@ -1,0 +1,16 @@
+<svg
+  width="100"
+  height="100"
+  viewBox="0 0 100 100"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M 12 12 L 56 12 L 88 44 L 88 88 L 48 88 A 36 36 0 0 1 12 52 Z"
+    fill="#2563EB"
+  />
+  <!-- Parabolic Bauhaus radar dish + emitter core, stepped wave arch & NE target blip (18x 4x4px squares on 4n grid, merged seam-free path) -->
+  <path
+    d="M 52 32 H 60 V 40 H 52 Z M 28 44 H 40 V 48 H 44 V 52 H 48 V 68 H 44 V 56 H 40 V 52 H 36 V 48 H 28 Z M 28 60 H 36 V 68 H 28 Z"
+    fill="#FFFFFF"
+  />
+</svg>
