@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ats-techstack-hiring-radar": {
+      "url": "https://mcp.apify.com/?tools=rinchan-hoshino/ats-techstack-hiring-radar",
+      "headers": {
+        "Authorization": "Bearer <YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}

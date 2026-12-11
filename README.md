@@ -87,6 +87,15 @@ Add to `.cursor/mcp.json` or `claude_desktop_config.json`:
 Example agent prompt:
 > *"Use `ats-techstack-hiring-radar` to scan `greenhouse:cloudflare`, `ashby:linear`, and `lever:plaid` for remote engineering roles mentioning Rust or Kubernetes, and summarize compensation bands."*
 
+## Examples
+
+Runnable API & MCP snippets using `APIFY_TOKEN` from your environment are in [`examples/`](./examples/):
+
+- [`examples/run_actor.py`](./examples/run_actor.py) — Python stdlib (`urllib.request`)
+- [`examples/run-actor.mjs`](./examples/run-actor.mjs) — Node.js 20+ native `fetch`
+- [`examples/run-actor.sh`](./examples/run-actor.sh) — cURL
+- [`examples/mcp-config.json`](./examples/mcp-config.json) — Hosted `mcp.apify.com` client config
+
 ## Local Development
 
 ```bash
